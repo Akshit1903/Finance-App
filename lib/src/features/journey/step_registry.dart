@@ -1,6 +1,6 @@
-import 'package:expense_and_net_worth_automation/src/features/document_upload/document_upload_view.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/eanw_script_view.dart';
-import 'package:expense_and_net_worth_automation/src/models/journey.dart';
+import 'package:finance_al/src/features/document_upload/document_upload_view.dart';
+import 'package:finance_al/src/features/eanw_script/eanw_script_view.dart';
+import 'package:finance_al/src/models/journey.dart';
 import 'package:flutter/material.dart';
 
 /// Configurable mapping from journey step IDs to their view builders.

@@ -1,9 +1,9 @@
 import 'package:confetti/confetti.dart';
-import 'package:expense_and_net_worth_automation/src/features/action/action_tab.dart';
-import 'package:expense_and_net_worth_automation/src/features/journey/journey_tab.dart';
-import 'package:expense_and_net_worth_automation/src/providers/auth_provider.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
-import 'package:expense_and_net_worth_automation/src/settings/settings_view.dart';
+import 'package:finance_al/src/features/action/action_tab.dart';
+import 'package:finance_al/src/features/journey/journey_tab.dart';
+import 'package:finance_al/src/providers/auth_provider.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
+import 'package:finance_al/src/settings/settings_view.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

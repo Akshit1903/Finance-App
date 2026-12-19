@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/utils/upload_status.dart';
+import 'package:finance_al/src/utils/upload_status.dart';
 import 'package:flutter/material.dart';
 
 class UploadDocument {

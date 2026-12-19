@@ -1,4 +1,4 @@
-name: expense_and_net_worth_automation
+name: finance_al
 description: "A new Flutter project."
 
 # Prevent accidental publishing to pub.dev.
@@ -42,7 +42,7 @@ dev_dependencies:
 package_rename_config:
   android:
     app_name: "Finance AL"
-    package_name: "com.akshit.expense_and_net_worth_automation"
+    package_name: "com.akshit.finance"
 
 launcher_name:
   default: "Finance AL"

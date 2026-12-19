@@ -2,10 +2,10 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/services/auth_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/constants.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/services/auth_service.dart';
+import 'package:finance_al/src/utils/constants.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:http/http.dart' as http;
 
 /// Result type for Google Workspace API calls.

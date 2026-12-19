@@ -1,4 +1,4 @@
-package com.akshit.expense_and_net_worth_automation
+package com.akshit.finance
 
 import io.flutter.embedding.android.FlutterActivity
 

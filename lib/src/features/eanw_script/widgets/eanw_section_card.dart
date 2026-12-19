@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/models/eanw_details.dart';
+import 'package:finance_al/src/models/eanw_details.dart';
 import 'package:flutter/material.dart';
 
 /// Renders a single EanwSection (e.g., Income, Expenses) as a card.

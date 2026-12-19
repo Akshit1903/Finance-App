@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/settings/snackbar_history.dart';
+import 'package:finance_al/src/settings/snackbar_history.dart';
 import 'package:flutter/material.dart';
 
 import 'settings_controller.dart';

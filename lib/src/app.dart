@@ -1,9 +1,9 @@
-import 'package:expense_and_net_worth_automation/src/home/unprocessed_transactions_page.dart';
-import 'package:expense_and_net_worth_automation/src/providers/auth_provider.dart';
-import 'package:expense_and_net_worth_automation/src/settings/settings_view.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transactions_page.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
-import 'package:expense_and_net_worth_automation/src/views/auth_page.dart';
+import 'package:finance_al/src/home/unprocessed_transactions_page.dart';
+import 'package:finance_al/src/providers/auth_provider.dart';
+import 'package:finance_al/src/settings/settings_view.dart';
+import 'package:finance_al/src/features/external_transactions/external_transactions_page.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/views/auth_page.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

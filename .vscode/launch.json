@@ -5,18 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "expense_and_net_worth_automation",
+            "name": "finance_al",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "expense_and_net_worth_automation (profile mode)",
+            "name": "finance_al (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "expense_and_net_worth_automation (release mode)",
+            "name": "finance_al (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

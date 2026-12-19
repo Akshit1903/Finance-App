@@ -1,5 +1,5 @@
-import 'package:expense_and_net_worth_automation/src/models/finance_log.dart';
-import 'package:expense_and_net_worth_automation/src/utils/transform_utils.dart';
+import 'package:finance_al/src/models/finance_log.dart';
+import 'package:finance_al/src/utils/transform_utils.dart';
 import 'package:flutter/material.dart';
 
 /// Renders a single FinanceLogGroup as a card.

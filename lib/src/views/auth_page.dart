@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/providers/auth_provider.dart';
+import 'package:finance_al/src/providers/auth_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

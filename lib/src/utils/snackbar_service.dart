@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/utils/constants.dart';
+import 'package:finance_al/src/utils/constants.dart';
 import 'package:flutter/material.dart';
 
 /// Centralized snackbar display and history tracking.

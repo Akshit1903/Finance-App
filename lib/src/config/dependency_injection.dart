@@ -1,10 +1,10 @@
-import 'package:expense_and_net_worth_automation/src/clients/google_workspace_client.dart';
-import 'package:expense_and_net_worth_automation/src/clients/home_server_client.dart';
-import 'package:expense_and_net_worth_automation/src/config/auth_config.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transaction_repository.dart';
-import 'package:expense_and_net_worth_automation/src/services/accounts_repository.dart';
-import 'package:expense_and_net_worth_automation/src/services/auth_service.dart';
-import 'package:expense_and_net_worth_automation/src/services/prefs_service.dart';
+import 'package:finance_al/src/clients/google_workspace_client.dart';
+import 'package:finance_al/src/clients/home_server_client.dart';
+import 'package:finance_al/src/config/auth_config.dart';
+import 'package:finance_al/src/features/external_transactions/external_transaction_repository.dart';
+import 'package:finance_al/src/services/accounts_repository.dart';
+import 'package:finance_al/src/services/auth_service.dart';
+import 'package:finance_al/src/services/prefs_service.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

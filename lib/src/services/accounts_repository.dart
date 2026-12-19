@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:expense_and_net_worth_automation/src/clients/home_server_client.dart';
-import 'package:expense_and_net_worth_automation/src/models/account.dart';
-import 'package:expense_and_net_worth_automation/src/services/prefs_service.dart';
+import 'package:finance_al/src/clients/home_server_client.dart';
+import 'package:finance_al/src/models/account.dart';
+import 'package:finance_al/src/services/prefs_service.dart';
 
 class AccountsRepository {
   final PrefsService _prefsService;

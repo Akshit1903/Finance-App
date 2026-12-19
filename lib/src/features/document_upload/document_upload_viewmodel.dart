@@ -1,11 +1,11 @@
-import 'package:expense_and_net_worth_automation/src/clients/google_workspace_client.dart';
-import 'package:expense_and_net_worth_automation/src/clients/home_server_client.dart';
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/models/document_upload.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
-import 'package:expense_and_net_worth_automation/src/utils/pdf_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/upload_status.dart';
+import 'package:finance_al/src/clients/google_workspace_client.dart';
+import 'package:finance_al/src/clients/home_server_client.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/models/document_upload.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
+import 'package:finance_al/src/utils/pdf_service.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/utils/upload_status.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 

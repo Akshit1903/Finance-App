@@ -1,6 +1,6 @@
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transaction_repository.dart';
-import 'package:expense_and_net_worth_automation/src/models/transaction.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/features/external_transactions/external_transaction_repository.dart';
+import 'package:finance_al/src/models/transaction.dart';
 import 'package:flutter/material.dart';
 
 class ExternalTransactionsViewModel extends ChangeNotifier {

@@ -1,5 +1,5 @@
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/validation_card.dart';
-import 'package:expense_and_net_worth_automation/src/models/validation.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/validation_card.dart';
+import 'package:finance_al/src/models/validation.dart';
 import 'package:flutter/material.dart';
 
 /// A collapsible section that shows a list of validation cards.

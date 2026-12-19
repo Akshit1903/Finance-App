@@ -1,6 +1,6 @@
-import 'package:expense_and_net_worth_automation/src/features/journey/step_registry.dart';
-import 'package:expense_and_net_worth_automation/src/features/summary/summary_view.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
+import 'package:finance_al/src/features/journey/step_registry.dart';
+import 'package:finance_al/src/features/summary/summary_view.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

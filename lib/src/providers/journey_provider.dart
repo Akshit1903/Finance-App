@@ -1,13 +1,13 @@
 import 'dart:async';
 
 import 'package:confetti/confetti.dart';
-import 'package:expense_and_net_worth_automation/src/clients/home_server_client.dart';
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/models/document_upload.dart';
-import 'package:expense_and_net_worth_automation/src/models/eanw_details.dart';
-import 'package:expense_and_net_worth_automation/src/models/journey.dart';
-import 'package:expense_and_net_worth_automation/src/services/accounts_repository.dart';
-import 'package:expense_and_net_worth_automation/src/services/auth_service.dart';
+import 'package:finance_al/src/clients/home_server_client.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/models/document_upload.dart';
+import 'package:finance_al/src/models/eanw_details.dart';
+import 'package:finance_al/src/models/journey.dart';
+import 'package:finance_al/src/services/accounts_repository.dart';
+import 'package:finance_al/src/services/auth_service.dart';
 import 'package:flutter/material.dart';
 
 /// Central state management for the finance journey.

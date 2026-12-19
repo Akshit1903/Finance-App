@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transaction_repository.dart';
-import 'package:expense_and_net_worth_automation/src/providers/auth_provider.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
-import 'package:expense_and_net_worth_automation/src/services/auth_service.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/features/external_transactions/external_transaction_repository.dart';
+import 'package:finance_al/src/providers/auth_provider.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
+import 'package:finance_al/src/services/auth_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:provider/provider.dart';

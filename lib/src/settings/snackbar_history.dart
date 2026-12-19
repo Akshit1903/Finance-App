@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:flutter/material.dart';
 
 class SnackbarHistory extends StatelessWidget {

@@ -1,10 +1,10 @@
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/eanw_script_viewmodel.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/shimmer_validation_card.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/submit_section.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/validation_section.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/working_eanw_card.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transactions_page.dart';
-import 'package:expense_and_net_worth_automation/src/models/journey.dart';
+import 'package:finance_al/src/features/eanw_script/eanw_script_viewmodel.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/shimmer_validation_card.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/submit_section.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/validation_section.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/working_eanw_card.dart';
+import 'package:finance_al/src/features/external_transactions/external_transactions_page.dart';
+import 'package:finance_al/src/models/journey.dart';
 import 'package:flutter/material.dart';
 
 /// Main view for the EANW Script journey step.

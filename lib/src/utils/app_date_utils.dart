@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/utils/constants.dart';
+import 'package:finance_al/src/utils/constants.dart';
 
 /// Date-related utility functions.
 class AppDateUtils {

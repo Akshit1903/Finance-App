@@ -1,5 +1,5 @@
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/eanw_section_card.dart';
-import 'package:expense_and_net_worth_automation/src/models/eanw_details.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/eanw_section_card.dart';
+import 'package:finance_al/src/models/eanw_details.dart';
 import 'package:flutter/material.dart';
 
 /// Full-page view showing EANW financial details beautifully.

@@ -1,4 +1,4 @@
-import 'package:expense_and_net_worth_automation/src/models/validation.dart';
+import 'package:finance_al/src/models/validation.dart';
 import 'package:flutter/material.dart';
 
 /// Renders a single validation item with pass/fail styling and failure message.

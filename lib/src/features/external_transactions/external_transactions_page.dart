@@ -1,9 +1,9 @@
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/external_transactions_view_model.dart';
-import 'package:expense_and_net_worth_automation/src/features/external_transactions/transaction_form_page.dart';
-import 'package:expense_and_net_worth_automation/src/models/transaction.dart';
-import 'package:expense_and_net_worth_automation/src/services/accounts_repository.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/features/external_transactions/external_transactions_view_model.dart';
+import 'package:finance_al/src/features/external_transactions/transaction_form_page.dart';
+import 'package:finance_al/src/models/transaction.dart';
+import 'package:finance_al/src/services/accounts_repository.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:flutter/material.dart';
 
 class ExternalTransactionsPage extends StatefulWidget {

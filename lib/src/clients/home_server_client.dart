@@ -1,13 +1,13 @@
 import 'dart:convert';
 
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/models/account.dart';
-import 'package:expense_and_net_worth_automation/src/models/document_upload.dart';
-import 'package:expense_and_net_worth_automation/src/models/eanw_details.dart';
-import 'package:expense_and_net_worth_automation/src/models/transaction.dart';
-import 'package:expense_and_net_worth_automation/src/models/validation.dart';
-import 'package:expense_and_net_worth_automation/src/services/auth_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/models/account.dart';
+import 'package:finance_al/src/models/document_upload.dart';
+import 'package:finance_al/src/models/eanw_details.dart';
+import 'package:finance_al/src/models/transaction.dart';
+import 'package:finance_al/src/models/validation.dart';
+import 'package:finance_al/src/services/auth_service.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:http/http.dart' as http;

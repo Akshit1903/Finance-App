@@ -1,6 +1,6 @@
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/eanw_script_viewmodel.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/features/eanw_script/eanw_script_viewmodel.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

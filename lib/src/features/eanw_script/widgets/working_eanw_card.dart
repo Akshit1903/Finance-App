@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/eanw_script_viewmodel.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/eanw_details_view.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/transform_utils.dart';
+import 'package:finance_al/src/features/eanw_script/eanw_script_viewmodel.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/eanw_details_view.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/utils/transform_utils.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';

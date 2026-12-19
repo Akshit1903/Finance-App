@@ -1,10 +1,10 @@
-import 'package:expense_and_net_worth_automation/src/clients/home_server_client.dart';
-import 'package:expense_and_net_worth_automation/src/config/dependency_injection.dart';
-import 'package:expense_and_net_worth_automation/src/features/eanw_script/widgets/eanw_section_card.dart';
-import 'package:expense_and_net_worth_automation/src/features/summary/finance_log_card.dart';
-import 'package:expense_and_net_worth_automation/src/models/eanw_details.dart';
-import 'package:expense_and_net_worth_automation/src/models/finance_log.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
+import 'package:finance_al/src/clients/home_server_client.dart';
+import 'package:finance_al/src/config/dependency_injection.dart';
+import 'package:finance_al/src/features/eanw_script/widgets/eanw_section_card.dart';
+import 'package:finance_al/src/features/summary/finance_log_card.dart';
+import 'package:finance_al/src/models/eanw_details.dart';
+import 'package:finance_al/src/models/finance_log.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

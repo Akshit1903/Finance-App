@@ -1,12 +1,12 @@
 import 'dart:io';
 
-import 'package:expense_and_net_worth_automation/src/features/document_upload/document_upload_viewmodel.dart';
-import 'package:expense_and_net_worth_automation/src/models/document_upload.dart';
-import 'package:expense_and_net_worth_automation/src/models/journey.dart';
-import 'package:expense_and_net_worth_automation/src/providers/journey_provider.dart';
-import 'package:expense_and_net_worth_automation/src/utils/snackbar_service.dart';
-import 'package:expense_and_net_worth_automation/src/utils/transform_utils.dart';
-import 'package:expense_and_net_worth_automation/src/utils/upload_status.dart';
+import 'package:finance_al/src/features/document_upload/document_upload_viewmodel.dart';
+import 'package:finance_al/src/models/document_upload.dart';
+import 'package:finance_al/src/models/journey.dart';
+import 'package:finance_al/src/providers/journey_provider.dart';
+import 'package:finance_al/src/utils/snackbar_service.dart';
+import 'package:finance_al/src/utils/transform_utils.dart';
+import 'package:finance_al/src/utils/upload_status.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
