@@ -1,5 +1,5 @@
 import 'package:finance_al/src/utils/upload_status.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class UploadDocument {
   final String id;

@@ -1,7 +1,7 @@
 import 'package:finance_al/src/features/journey/step_registry.dart';
 import 'package:finance_al/src/features/summary/summary_view.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Action tab: renders the current in-progress step's view,

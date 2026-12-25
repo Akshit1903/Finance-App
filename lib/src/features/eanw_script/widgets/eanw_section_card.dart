@@ -1,5 +1,5 @@
 import 'package:finance_al/src/models/eanw_details.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Renders a single EanwSection (e.g., Income, Expenses) as a card.
 ///

@@ -1,5 +1,5 @@
 import 'package:finance_al/src/utils/snackbar_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SnackbarHistory extends StatelessWidget {
   const SnackbarHistory({super.key});
@@ -23,8 +23,7 @@ class SnackbarHistory extends StatelessWidget {
                 valueListenable: SnackbarService.snackbarHistory,
                 builder: (context, history, child) {
                   if (history.isEmpty) {
-                    return const Center(
-                        child: Text("No snackbars shown yet."));
+                    return const Center(child: Text("No snackbars shown yet."));
                   }
                   return ListView.builder(
                     itemCount: history.length,

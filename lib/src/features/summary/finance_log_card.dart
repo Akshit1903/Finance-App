@@ -1,6 +1,6 @@
 import 'package:finance_al/src/models/finance_log.dart';
 import 'package:finance_al/src/utils/transform_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Renders a single FinanceLogGroup as a card.
 ///

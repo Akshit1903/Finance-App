@@ -1,7 +1,7 @@
 import 'package:finance_al/src/config/dependency_injection.dart';
 import 'package:finance_al/src/features/external_transactions/external_transaction_repository.dart';
 import 'package:finance_al/src/models/transaction.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExternalTransactionsViewModel extends ChangeNotifier {
   final ExternalTransactionRepository _repository =

@@ -1,6 +1,6 @@
 import 'package:finance_al/src/features/eanw_script/widgets/eanw_section_card.dart';
 import 'package:finance_al/src/models/eanw_details.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Full-page view showing EANW financial details beautifully.
 ///

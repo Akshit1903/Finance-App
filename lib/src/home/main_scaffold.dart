@@ -4,7 +4,7 @@ import 'package:finance_al/src/features/journey/journey_tab.dart';
 import 'package:finance_al/src/providers/auth_provider.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:finance_al/src/settings/settings_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Main scaffold with 2-tab PageView navigation: Action (left) and Journey (right).
@@ -35,7 +35,9 @@ class _MainScaffoldState extends State<MainScaffold> {
 
   @override
   void dispose() {
-    context.read<JourneyProvider>().detachPageController();
+    if (mounted) {
+      context.read<JourneyProvider>().detachPageController();
+    }
     _pageController.dispose();
     super.dispose();
   }

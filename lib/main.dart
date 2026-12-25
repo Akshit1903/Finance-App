@@ -5,8 +5,8 @@ import 'package:finance_al/src/features/external_transactions/external_transacti
 import 'package:finance_al/src/providers/auth_provider.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:finance_al/src/services/auth_service.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import 'src/app.dart';

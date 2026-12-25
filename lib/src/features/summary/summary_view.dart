@@ -5,7 +5,7 @@ import 'package:finance_al/src/features/summary/finance_log_card.dart';
 import 'package:finance_al/src/models/eanw_details.dart';
 import 'package:finance_al/src/models/finance_log.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Summary view shown when the entire journey is complete.
@@ -109,12 +109,12 @@ class _SummaryViewState extends State<SummaryView> {
                   child: MaterialBanner(
                     backgroundColor: theme.colorScheme.errorContainer,
                     elevation: 0,
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 16, vertical: 8),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                     content: Text(
                       _error!,
-                      style: TextStyle(
-                          color: theme.colorScheme.onErrorContainer),
+                      style:
+                          TextStyle(color: theme.colorScheme.onErrorContainer),
                     ),
                     actions: [
                       TextButton(
@@ -158,7 +158,6 @@ class _SummaryViewState extends State<SummaryView> {
                 ],
               ),
               const SizedBox(height: 16),
-
               ..._mainEANWDetails!.allSections.map(
                 (entry) => EanwSectionCard(
                   title: entry.key,
@@ -177,7 +176,6 @@ class _SummaryViewState extends State<SummaryView> {
                 ),
               ),
               const SizedBox(height: 12),
-
               if (_financeLog!.month.isNotEmpty) ...[
                 Text(
                   'Monthly',
@@ -188,7 +186,6 @@ class _SummaryViewState extends State<SummaryView> {
                 ..._financeLog!.month
                     .map((g) => FinanceLogCard(financeLogGroup: g)),
               ],
-
               if (_financeLog!.quarter.isNotEmpty) ...[
                 const SizedBox(height: 16),
                 Text(
@@ -200,7 +197,6 @@ class _SummaryViewState extends State<SummaryView> {
                 ..._financeLog!.quarter
                     .map((g) => FinanceLogCard(financeLogGroup: g)),
               ],
-
               if (_financeLog!.year.isNotEmpty) ...[
                 const SizedBox(height: 16),
                 Text(

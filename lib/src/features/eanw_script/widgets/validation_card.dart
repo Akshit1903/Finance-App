@@ -1,5 +1,5 @@
 import 'package:finance_al/src/models/validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Renders a single validation item with pass/fail styling and failure message.
 class ValidationCard extends StatelessWidget {

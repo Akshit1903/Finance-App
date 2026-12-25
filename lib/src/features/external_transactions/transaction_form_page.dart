@@ -3,7 +3,7 @@ import 'package:finance_al/src/models/account.dart';
 import 'package:finance_al/src/models/transaction.dart';
 import 'package:finance_al/src/services/accounts_repository.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TransactionFormPage extends StatefulWidget {
   final Transaction? transaction;
@@ -160,7 +160,8 @@ class _TransactionFormPageState extends State<TransactionFormPage> {
 
                       // Account Dropdown Menu
                       DropdownButtonFormField<String>(
-                        initialValue: _accounts.any((a) => a.accountId == _selectedAccountId)
+                        initialValue: _accounts
+                                .any((a) => a.accountId == _selectedAccountId)
                             ? _selectedAccountId
                             : null,
                         decoration: const InputDecoration(

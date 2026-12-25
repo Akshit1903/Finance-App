@@ -4,7 +4,7 @@ import 'package:finance_al/src/features/external_transactions/transaction_form_p
 import 'package:finance_al/src/models/transaction.dart';
 import 'package:finance_al/src/services/accounts_repository.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExternalTransactionsPage extends StatefulWidget {
   const ExternalTransactionsPage({super.key});
@@ -152,8 +152,8 @@ class _ExternalTransactionsPageState extends State<ExternalTransactionsPage> {
                         itemBuilder: (context, index) {
                           final tx = _viewModel.transactions[index];
                           final isCr = tx.drcr == 'CR';
-                          final accountName = _accountsRepository
-                              .getAccountName(tx.accountId);
+                          final accountName =
+                              _accountsRepository.getAccountName(tx.accountId);
 
                           return Card(
                             elevation: 0,

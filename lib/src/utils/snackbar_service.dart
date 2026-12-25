@@ -1,5 +1,5 @@
 import 'package:finance_al/src/utils/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Centralized snackbar display and history tracking.
 ///
@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 /// History is capped at [AppConstants.maxSnackbarHistorySize] entries
 /// to prevent unbounded memory growth (SEC-7).
 class SnackbarService {
-  SnackbarService._(); 
+  SnackbarService._();
 
   static final GlobalKey<ScaffoldMessengerState> scaffoldMessengerKey =
       GlobalKey<ScaffoldMessengerState>();

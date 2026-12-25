@@ -1,10 +1,10 @@
+import 'package:finance_al/src/features/external_transactions/external_transactions_page.dart';
 import 'package:finance_al/src/home/unprocessed_transactions_page.dart';
 import 'package:finance_al/src/providers/auth_provider.dart';
 import 'package:finance_al/src/settings/settings_view.dart';
-import 'package:finance_al/src/features/external_transactions/external_transactions_page.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:finance_al/src/views/auth_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import 'home/main_scaffold.dart';

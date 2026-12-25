@@ -1,5 +1,5 @@
 import 'package:finance_al/src/settings/snackbar_history.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'settings_controller.dart';
 

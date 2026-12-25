@@ -1,7 +1,7 @@
 import 'package:finance_al/src/features/journey/step_registry.dart';
 import 'package:finance_al/src/models/journey.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Journey tab: stepper overview of all journey steps with live evaluation states.
@@ -32,12 +32,14 @@ class JourneyTab extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: Colors.green.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(16),
-                    border: Border.all(color: Colors.green.withValues(alpha: 0.3)),
+                    border:
+                        Border.all(color: Colors.green.withValues(alpha: 0.3)),
                   ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(Icons.check_circle, color: Colors.green, size: 28),
+                      const Icon(Icons.check_circle,
+                          color: Colors.green, size: 28),
                       const SizedBox(width: 12),
                       Text(
                         'Journey Complete',
@@ -110,7 +112,8 @@ class _StepCard extends StatelessWidget {
             child: Card(
               elevation: 0,
               color: isPending
-                  ? theme.colorScheme.surfaceContainerHighest.withValues(alpha: 0.15)
+                  ? theme.colorScheme.surfaceContainerHighest
+                      .withValues(alpha: 0.15)
                   : null,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(14),

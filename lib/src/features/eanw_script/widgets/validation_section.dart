@@ -1,6 +1,6 @@
 import 'package:finance_al/src/features/eanw_script/widgets/validation_card.dart';
 import 'package:finance_al/src/models/validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A collapsible section that shows a list of validation cards.
 ///
@@ -35,9 +35,8 @@ class ValidationSection extends StatelessWidget {
         ),
         initiallyExpanded: initiallyExpanded,
         childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-        children: validations
-            .map((v) => ValidationCard(validation: v))
-            .toList(),
+        children:
+            validations.map((v) => ValidationCard(validation: v)).toList(),
       ),
     );
   }

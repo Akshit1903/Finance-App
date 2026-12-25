@@ -7,8 +7,8 @@ import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:finance_al/src/utils/transform_utils.dart';
 import 'package:finance_al/src/utils/upload_status.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// View for the document upload journey step.

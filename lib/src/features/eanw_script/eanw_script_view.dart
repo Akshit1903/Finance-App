@@ -5,7 +5,7 @@ import 'package:finance_al/src/features/eanw_script/widgets/validation_section.d
 import 'package:finance_al/src/features/eanw_script/widgets/working_eanw_card.dart';
 import 'package:finance_al/src/features/external_transactions/external_transactions_page.dart';
 import 'package:finance_al/src/models/journey.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Main view for the EANW Script journey step.
 class EanwScriptView extends StatefulWidget {
@@ -74,12 +74,12 @@ class _EanwScriptViewState extends State<EanwScriptView> {
                   child: MaterialBanner(
                     backgroundColor: theme.colorScheme.errorContainer,
                     elevation: 0,
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 16, vertical: 8),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                     content: Text(
                       _viewModel.error!,
-                      style: TextStyle(
-                          color: theme.colorScheme.onErrorContainer),
+                      style:
+                          TextStyle(color: theme.colorScheme.onErrorContainer),
                     ),
                     actions: [
                       TextButton(

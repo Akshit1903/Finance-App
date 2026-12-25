@@ -4,7 +4,7 @@ import 'package:finance_al/src/features/external_transactions/external_transacti
 import 'package:finance_al/src/models/eanw_details.dart';
 import 'package:finance_al/src/models/journey.dart';
 import 'package:finance_al/src/models/validation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// ViewModel for the EANW Script journey step.
 class EanwScriptViewModel extends ChangeNotifier {
@@ -32,11 +32,9 @@ class EanwScriptViewModel extends ChangeNotifier {
     initFuture = fetchWorkingEanw();
   }
 
-  bool get hasWorkingSheet =>
-      workingEanwResponse?.hasWorkingSheet ?? false;
+  bool get hasWorkingSheet => workingEanwResponse?.hasWorkingSheet ?? false;
 
-  bool get allValidationsPassed =>
-      validationResponse?.isSuccess ?? false;
+  bool get allValidationsPassed => validationResponse?.isSuccess ?? false;
 
   bool get canCommit =>
       allValidationsPassed &&

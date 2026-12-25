@@ -1,7 +1,7 @@
 import 'package:finance_al/src/features/eanw_script/eanw_script_viewmodel.dart';
 import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Section providing Evaluate EANW and Commit EANW actions.
@@ -122,8 +122,7 @@ class SubmitSection extends StatelessWidget {
               ),
               style: FilledButton.styleFrom(
                 padding: const EdgeInsets.symmetric(vertical: 16),
-                backgroundColor:
-                    allPassed ? Colors.green.shade700 : null,
+                backgroundColor: allPassed ? Colors.green.shade700 : null,
               ),
             ),
 

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:finance_al/src/config/dependency_injection.dart';
 import 'package:finance_al/src/services/auth_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AuthProvider extends ChangeNotifier {
   final AuthService _authService;

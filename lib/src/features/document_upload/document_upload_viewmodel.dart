@@ -1,3 +1,4 @@
+import 'package:file_picker/file_picker.dart';
 import 'package:finance_al/src/clients/google_workspace_client.dart';
 import 'package:finance_al/src/clients/home_server_client.dart';
 import 'package:finance_al/src/config/dependency_injection.dart';
@@ -6,8 +7,7 @@ import 'package:finance_al/src/providers/journey_provider.dart';
 import 'package:finance_al/src/utils/pdf_service.dart';
 import 'package:finance_al/src/utils/snackbar_service.dart';
 import 'package:finance_al/src/utils/upload_status.dart';
-import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// ViewModel for Document Upload step.
 /// Fetches statuses from GET finance/documents.
@@ -169,7 +169,8 @@ class DocumentUploadViewModel extends ChangeNotifier {
         doc.path = await PdfService.extractPdfFromZip(path);
       } catch (_) {
         if (password != null && password.isNotEmpty) {
-          doc.path = await PdfService.extractPdfFromZip(path, password: password);
+          doc.path =
+              await PdfService.extractPdfFromZip(path, password: password);
         } else {
           rethrow;
         }

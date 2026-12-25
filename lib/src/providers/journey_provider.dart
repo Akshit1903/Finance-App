@@ -8,7 +8,7 @@ import 'package:finance_al/src/models/eanw_details.dart';
 import 'package:finance_al/src/models/journey.dart';
 import 'package:finance_al/src/services/accounts_repository.dart';
 import 'package:finance_al/src/services/auth_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Central state management for the finance journey.
 class JourneyProvider extends ChangeNotifier {
